@@ -8,7 +8,7 @@
 
 > Minigo is an independent project. It is not the MinIO server.
 
- [فارسی](docs/README/fa.md) · [Deutsch](docs/README/de.md) · [Español](docs/README/es.md) · [Français](docs/README/fr.md) · [简体中文](docs/README/zh.md) · [Русский](docs/README/ru.md) · [日本語](docs/README/ja.md)
+[فارسی](docs/README/fa.md) · [Deutsch](docs/README/de.md) · [Español](docs/README/es.md) · [Français](docs/README/fr.md) · [简体中文](docs/README/zh.md) · [Русский](docs/README/ru.md) · [日本語](docs/README/ja.md)
 
 ## Overview
 
