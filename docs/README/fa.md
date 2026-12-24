@@ -1,7 +1,9 @@
 # Minigo
+
 <p align="center">
   <img src="../Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
 </p>
+
 **Minigo** یک سامانهٔ ذخیره‌سازی اشیای توزیع‌شده است که با Go نوشته شده است. این پروژه هماهنگی ذخیره‌سازی را از نگهداری داده‌ها جدا می‌کند: Coordinator گره‌های ذخیره‌سازی و رزروها را مدیریت می‌کند و Storage Nodeها فضای لازم برای ذخیرهٔ اشیا را فراهم می‌کنند.
 
 > Minigo پروژه‌ای مستقل است و سرور MinIO نیست.
@@ -268,6 +270,10 @@ minigo/
 ├── go.mod
 └── README.md
 ```
+
+<p align="center">
+  <img src="../minigo.webp" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 
 ## نقشهٔ راه
 

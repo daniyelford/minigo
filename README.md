@@ -1,7 +1,9 @@
 # Minigo
+
 <p align="center">
   <img src="./docs/Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
 </p>
+
 **Minigo** is a distributed object storage system written in Go. It separates storage coordination from object data storage: a Coordinator manages storage nodes and reservations, while Storage Nodes provide the capacity used to store objects.
 
 > Minigo is an independent project. It is not the MinIO server.
@@ -284,6 +286,10 @@ minigo/
 ├── go.mod
 └── README.md
 ```
+
+<p align="center">
+  <img src="./docs/minigo.webp" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 
 ## Roadmap
 
