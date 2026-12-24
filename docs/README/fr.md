@@ -1,5 +1,7 @@
 # Minigo
-
+<p align="center">
+  <img src="../Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 **Minigo** est un système distribué de stockage d’objets écrit en Go. Il sépare la coordination du stockage des données : le Coordinator gère les nœuds de stockage et les réservations, tandis que les Storage Nodes fournissent la capacité nécessaire au stockage des objets.
 
 > Minigo est un projet indépendant. Ce n’est pas le serveur MinIO.

@@ -1,5 +1,7 @@
 # Minigo
-
+<p align="center">
+  <img src="../Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 **Minigo** — распределённая система объектного хранилища, написанная на Go. Она разделяет координацию хранения и хранение данных: Coordinator управляет узлами хранения и резервированиями, а Storage Node предоставляют ёмкость для размещения объектов.
 
 > Minigo — независимый проект, а не сервер MinIO.

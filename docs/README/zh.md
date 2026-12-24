@@ -1,5 +1,7 @@
 # Minigo
-
+<p align="center">
+  <img src="../Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 **Minigo** 是一个使用 Go 编写的分布式对象存储系统。它将存储协调与对象数据存储分离：Coordinator 负责管理存储节点和存储预留，Storage Node 提供实际的对象存储容量。
 
 > Minigo 是一个独立项目，并不是 MinIO Server。

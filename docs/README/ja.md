@@ -1,5 +1,7 @@
 # Minigo
-
+<p align="center">
+  <img src="../Minigo-Distributed-Storage-Logo.png" alt="Minigo - Distributed Object Storage" width="600">
+</p>
 **Minigo** は Go で開発された分散オブジェクトストレージシステムです。ストレージの調整とオブジェクトデータの保存を分離しています。Coordinator がストレージノードと予約を管理し、Storage Node がオブジェクトを保存するための容量を提供します。
 
 > Minigo は独立したプロジェクトであり、MinIO Server ではありません。
