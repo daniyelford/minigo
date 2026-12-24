@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "reservations": {
+    "0537f36f20d6ea8333b8671ba16452d9": {
+      "id": "0537f36f20d6ea8333b8671ba16452d9",
+      "object_key": "6b260e521aa1c37ff37c27be_1797803778329424500_2.PNG",
+      "required_bytes": 25548,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T21:56:18.3374275Z",
+      "expires_at": "2026-12-20T21:58:18.3374275Z",
+      "committed_at": "2026-12-20T21:56:18.4159121Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "0845d64a2d02b20820ae193f8aa2863f": {
+      "id": "0845d64a2d02b20820ae193f8aa2863f",
+      "object_key": "6b2851078b93975633875a90_1797812028540664800_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-21T00:13:48.5418827Z",
+      "expires_at": "2026-12-21T00:15:48.5418827Z",
+      "committed_at": "2026-12-21T00:13:48.6712627Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "12dddaca4339bec83ec5b037c442285e": {
+      "id": "12dddaca4339bec83ec5b037c442285e",
+      "object_key": "6b2851078b93975633875a90_1797812614167721800_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-21T00:23:34.1720065Z",
+      "expires_at": "2026-12-21T00:25:34.1720065Z",
+      "committed_at": "2026-12-21T00:23:34.2383412Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "2473d3d66f66f0cdf60234ce354ed163": {
+      "id": "2473d3d66f66f0cdf60234ce354ed163",
+      "object_key": "6b2851078b93975633875a90_1797807715542667500_2.PNG",
+      "required_bytes": 25548,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:01:55.5447454Z",
+      "expires_at": "2026-12-20T23:03:55.5447454Z",
+      "committed_at": "2026-12-20T23:01:55.5946445Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "29c05df381f2f145d47238862034d432": {
+      "id": "29c05df381f2f145d47238862034d432",
+      "object_key": "6b260e521aa1c37ff37c27be_1797765191516502900_minio structure.jpg",
+      "required_bytes": 51194,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T11:13:11.5233846Z",
+      "expires_at": "2026-12-20T11:15:11.5233846Z",
+      "committed_at": "2026-12-20T11:13:11.5703559Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "5b304530bf382378663ed165f857de4e": {
+      "id": "5b304530bf382378663ed165f857de4e",
+      "object_key": "+989336160295_1797656146_2.PNG",
+      "required_bytes": 27803,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-19T04:55:46.1685615Z",
+      "expires_at": "2026-12-19T04:57:46.1685615Z",
+      "committed_at": "2026-12-19T04:55:46.2343413Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "5fc565d68e9d48c89ea3306036ca9800": {
+      "id": "5fc565d68e9d48c89ea3306036ca9800",
+      "object_key": "6b260e521aa1c37ff37c27be_1797803778530971300_sip account.PNG",
+      "required_bytes": 20478,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T21:56:18.5344424Z",
+      "expires_at": "2026-12-20T21:58:18.5344424Z",
+      "committed_at": "2026-12-20T21:56:18.6057841Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "66322f393d55a267f9255274f57071a1": {
+      "id": "66322f393d55a267f9255274f57071a1",
+      "object_key": "+989336160295_1797765060_2.PNG",
+      "required_bytes": 25548,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T11:11:00.465804Z",
+      "expires_at": "2026-12-20T11:13:00.465804Z",
+      "committed_at": "2026-12-20T11:11:00.5579215Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "66564d75c0029996fad7a4c966c65860": {
+      "id": "66564d75c0029996fad7a4c966c65860",
+      "object_key": "6b2851078b93975633875a90_1797807733917298700_Programming God Stone Tablet.png",
+      "required_bytes": 3526146,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:02:13.9178846Z",
+      "expires_at": "2026-12-20T23:04:13.9178846Z",
+      "committed_at": "2026-12-20T23:02:14.0238658Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "6dbf7905ab8523767afa5627c68eab9c": {
+      "id": "6dbf7905ab8523767afa5627c68eab9c",
+      "object_key": "6b260e521aa1c37ff37c27be_1797765093952734500_Programming God Stone Tablet.png",
+      "required_bytes": 3526146,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T11:11:33.9543418Z",
+      "expires_at": "2026-12-20T11:13:33.9543418Z",
+      "committed_at": "2026-12-20T11:11:34.0965448Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "77fee45baa5c2aec0b7561a0c9af1fc4": {
+      "id": "77fee45baa5c2aec0b7561a0c9af1fc4",
+      "object_key": "+989336160295_1797686526_Programming God Stone Tablet.png",
+      "required_bytes": 3526146,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-19T13:22:06.4126106Z",
+      "expires_at": "2026-12-19T13:24:06.4126106Z",
+      "committed_at": "2026-12-19T13:22:06.7020795Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "88f4b476ac098af554b5cfa9c7b64554": {
+      "id": "88f4b476ac098af554b5cfa9c7b64554",
+      "object_key": "6b2851078b93975633875a90_1797807754605174600_2.PNG",
+      "required_bytes": 25548,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:02:34.6062628Z",
+      "expires_at": "2026-12-20T23:04:34.6062628Z",
+      "committed_at": "2026-12-20T23:02:34.6593808Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "92b2c45ebe6f4c537dce6e95f8213ea2": {
+      "id": "92b2c45ebe6f4c537dce6e95f8213ea2",
+      "object_key": "6b2851078b93975633875a90_1797807682400032800_sip account.PNG",
+      "required_bytes": 20478,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:01:22.4011827Z",
+      "expires_at": "2026-12-20T23:03:22.4011827Z",
+      "committed_at": "2026-12-20T23:01:22.4587444Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "999d22a10ac31dfd19a54605ef5e9fef": {
+      "id": "999d22a10ac31dfd19a54605ef5e9fef",
+      "object_key": "6b2851078b93975633875a90_1798054283045052700_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-23T19:31:23.0456186Z",
+      "expires_at": "2026-12-23T19:33:23.0456186Z",
+      "committed_at": "2026-12-23T19:31:23.1184042Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "a1634575819202f24a1d3b10a7203208": {
+      "id": "a1634575819202f24a1d3b10a7203208",
+      "object_key": "integration-test/delete-test.txt",
+      "required_bytes": 38,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-18T14:29:21.3311536Z",
+      "expires_at": "2026-12-18T14:31:21.3311536Z",
+      "committed_at": "2026-12-18T14:29:21.3683044Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "a25db0978051c9b9a7ddda7af62d7e6d": {
+      "id": "a25db0978051c9b9a7ddda7af62d7e6d",
+      "object_key": "6b260e521aa1c37ff37c27be_1797803778426177700_minio structure.jpg",
+      "required_bytes": 51194,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T21:56:18.4287149Z",
+      "expires_at": "2026-12-20T21:58:18.4287149Z",
+      "committed_at": "2026-12-20T21:56:18.5224414Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "a6298e6f992089274c5f73c125f9b0f5": {
+      "id": "a6298e6f992089274c5f73c125f9b0f5",
+      "object_key": "6b2851078b93975633875a90_1797807797167645900_sip account.PNG",
+      "required_bytes": 20478,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:03:17.1681913Z",
+      "expires_at": "2026-12-20T23:05:17.1681913Z",
+      "committed_at": "2026-12-20T23:03:17.223353Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "a9c57b5d646bed93913cba3c2a60ac53": {
+      "id": "a9c57b5d646bed93913cba3c2a60ac53",
+      "object_key": "+989336160296_1797804295_workspace.PNG",
+      "required_bytes": 47915,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T22:04:55.5783326Z",
+      "expires_at": "2026-12-20T22:06:55.5783326Z",
+      "committed_at": "2026-12-20T22:04:55.6284363Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "bdcf2d539600e3a4fe58c60b6d0e912c": {
+      "id": "bdcf2d539600e3a4fe58c60b6d0e912c",
+      "object_key": "6b2851078b93975633875a90_1797807774428572400_minio structure.jpg",
+      "required_bytes": 51194,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:02:54.4291126Z",
+      "expires_at": "2026-12-20T23:04:54.4291126Z",
+      "committed_at": "2026-12-20T23:02:54.4783593Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "beec852b5a9316690a3749377bfbd3db": {
+      "id": "beec852b5a9316690a3749377bfbd3db",
+      "object_key": "6b2851078b93975633875a90_1797807631778465700_74f8258622e54276592e6ffc25ff716b6236865-360p__19401.mp4",
+      "required_bytes": 29146027,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:00:31.7856261Z",
+      "expires_at": "2026-12-20T23:02:31.7856261Z",
+      "committed_at": "2026-12-20T23:00:32.4821609Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "c0d7974f7c4c675fa4e3361cd613f2ac": {
+      "id": "c0d7974f7c4c675fa4e3361cd613f2ac",
+      "object_key": "6b2851078b93975633875a90_1798054307575851800_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-23T19:31:47.5776422Z",
+      "expires_at": "2026-12-23T19:33:47.5776422Z",
+      "committed_at": "2026-12-23T19:31:47.6386039Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "c25a1cfa5f5a30d5a33decdd223b3458": {
+      "id": "c25a1cfa5f5a30d5a33decdd223b3458",
+      "object_key": "6b2851078b93975633875a90_1797809621471652400_Expend4bles.2023.mkv",
+      "required_bytes": 1100475869,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-20T23:33:41.4897125Z",
+      "expires_at": "2026-12-20T23:35:41.4897125Z",
+      "committed_at": "2026-12-20T23:34:02.0760436Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "daebd746417d8ab58bdd3c4258ef4aa9": {
+      "id": "daebd746417d8ab58bdd3c4258ef4aa9",
+      "object_key": "6b2851078b93975633875a90_1798054264385934100_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-23T19:31:04.3945273Z",
+      "expires_at": "2026-12-23T19:33:04.3945273Z",
+      "committed_at": "2026-12-23T19:31:04.4768723Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "ee3bdd9f8121d746c721ba05f2404fde": {
+      "id": "ee3bdd9f8121d746c721ba05f2404fde",
+      "object_key": "6b2851078b93975633875a90_1797881953636433200_workspace.PNG",
+      "required_bytes": 350463,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-21T19:39:13.6525718Z",
+      "expires_at": "2026-12-21T19:41:13.6525718Z",
+      "committed_at": "2026-12-21T19:39:13.7121338Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    },
+    "ff88bbbf3f8cf312479e5007287c0697": {
+      "id": "ff88bbbf3f8cf312479e5007287c0697",
+      "object_key": "integration-test/sample-upload.txt",
+      "required_bytes": 38,
+      "replicas": 1,
+      "node_ids": [
+        "node-1"
+      ],
+      "status": "committed",
+      "created_at": "2026-12-18T14:22:00.8753007Z",
+      "expires_at": "2026-12-18T14:24:00.8753007Z",
+      "committed_at": "2026-12-18T14:22:00.9513878Z",
+      "reconciled_node_ids": [
+        "node-1"
+      ]
+    }
+  }
+}
